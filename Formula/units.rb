@@ -40,6 +40,6 @@ class Units < Formula
   end
 
   test do
-    assert_match "28.779142", shell_output("#{bin}/gunits -t '420 kg' slugs")
+    assert_match "0.028779142", shell_output("#{bin}/gunits -t '420 g' slugs")
   end
 end
