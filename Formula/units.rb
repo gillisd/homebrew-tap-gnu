@@ -40,7 +40,7 @@ class Units < Formula
   end
 
   test do
-    units = OS.mac? ? bin/"gunits" : bin/"units"
-    assert_match "0.028779142", shell_output("#{units} -t '420 g' slugs")
+    units = OS.mac? ? "gunits" : "units"
+    assert_match "0.028779142", shell_output("#{bin}/#{units} -t '420 g' slugs")
   end
 end
