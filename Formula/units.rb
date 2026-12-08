@@ -40,6 +40,7 @@ class Units < Formula
   end
 
   test do
+    # The "g" program prefix is only applied on macOS.
     units = OS.mac? ? "gunits" : "units"
     assert_match "0.028779142", shell_output("#{bin}/#{units} -t '420 g' slugs")
   end
