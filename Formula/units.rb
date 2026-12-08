@@ -6,6 +6,13 @@ class Units < Formula
   sha256 "e1bbdb09672e7c08eee986749e7a1629eb84a6bdf41f5a2a79d6804444abbe10"
   license "GPL-3.0-or-later"
 
+  bottle do
+    root_url "https://github.com/gillisd/homebrew-tap-gnu/releases/download/units-2.27"
+    rebuild 1
+    sha256 arm64_tahoe:  "df78c4482dfe2d0f4450fce06dad7504ddaa1bafc7e99413cfad16a94ef822df"
+    sha256 x86_64_linux: "095c78ac3eff5447d529f7e857297e7e25da59d981a0c23d7bf9eaa937e5c1cb"
+  end
+
   deny_network_access!
 
   def install
